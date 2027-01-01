@@ -14,9 +14,9 @@ tauri-plugin-opener = "2"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 toml = "=1.1.6"
-discord-rich-presence = "=1.1.0"
+discord-rich-presence = "=1.2.0"
 reqwest = { version = "0.12", features = ["json", "rustls-tls"] }
-zip = "8"
+zip = "9"
 sha2 = "0.11"
 sha1 = "0.11"
 dirs = "7"
@@ -53,6 +53,6 @@ required-features = ["backend-check"]
 
 [target.'cfg(windows)'.dependencies]
 keyring = {version="3",features= ["windows-native"] }
-window-vibrancy = "=0.8.1"
+window-vibrancy = "=0.9.0"
 [target.'cfg(target_os="linux")'.dependencies]
 keyring = {version="3",features= ["sync-secret-service", "crypto-rust"] }
